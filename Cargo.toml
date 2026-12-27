@@ -1,0 +1,3 @@
+[workspace]
+members = ["inventory-care", "advancement-notices"]
+resolver = "3"

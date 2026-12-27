@@ -1,0 +1,10 @@
+[package]
+name = "decoctum-advancement-notices"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+publish = false
+description = "Original native advancement plaques for pinned Decoctum Horizon"
+
+[lib]
+path = "mixins/decoctum_advancement_notices/runtime.rs"

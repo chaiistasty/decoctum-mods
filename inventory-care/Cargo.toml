@@ -1,0 +1,10 @@
+[package]
+name = "decoctum-inventory-care"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+publish = false
+description = "Native equipment durability warnings for Decoctum Horizon"
+
+[lib]
+path = "mixins/decoctum_inventory_care/runtime.rs"

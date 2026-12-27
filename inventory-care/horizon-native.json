@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "decoctum_inventory_care",
+  "version": "0.1.0",
+  "game": "26.3",
+  "horizon": "d3f799f5d51df0e18f57bf5bb35b01c320b18fdb",
+  "mixins": "5a64af938ec86b00d53d16a408aabc0038fb3e57",
+  "hooks": 411
+}
